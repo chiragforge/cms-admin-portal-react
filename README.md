@@ -18,8 +18,6 @@ npm install
 npm run dev
 ```
 
-Use the separately provided backend when exercising API-connected screens. Do not add backend source, company credentials, API keys, JWT secrets, database connection strings, or `.env` files to this frontend repository.
-
 ## Build
 
 ```powershell
